@@ -1,6 +1,6 @@
 # www.rfs-software.com
 
-Website of **RFS Group LLC**, a Georgia limited liability company based in Alpharetta, Georgia.
+Website of **RFS Software**, a division of RFS Group LLC (a Georgia limited liability company based in Alpharetta, Georgia).
 
 Plain static HTML and CSS: no build step, no cookies, no analytics, nothing loaded from third parties.
 
