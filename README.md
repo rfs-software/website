@@ -16,6 +16,7 @@ Plain static HTML and CSS: no build step, no cookies, no analytics, nothing load
 | `assets/rfs-logo-on-light.svg` | Logo lockup for light backgrounds |
 | `assets/rfs-logo-card.svg` | Logo on its navy rounded card |
 | `assets/rfs-mark.svg`, `favicon.svg` | Radar mark only |
+| `assets/og-image.png` | Social link preview (1200×630), the card logo on a light background |
 | `CNAME` | Custom domain for GitHub Pages (`www.rfs-software.com`) |
 
 ## Edit and publish
@@ -54,3 +55,9 @@ The "RFS" and "Software" wordmark is set in Teko (SIL Open Font License) and has
 been converted to vector outlines, so the site loads no web font. To change the
 wordmark, edit the brand master and regenerate the outlines; do not add a Google
 Fonts link, because the Privacy Policy says the site makes no third-party requests.
+
+The social link preview (`assets/og-image.png`, used by `og:image` on every page)
+is the card logo centred on a #e7ecf2 background at 1200×630. Social networks do not
+accept SVG previews, so after changing the card logo, re-render the PNG, for example
+with headless Chrome (`--headless=new --window-size=1200,630 --screenshot`) on a page
+that shows `assets/rfs-logo-card.svg` at 600×400 in the middle.
