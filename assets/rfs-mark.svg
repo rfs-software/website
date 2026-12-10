@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13.47 24.45 80 80" width="80" height="80" role="img" aria-label="RFS Software mark">
+  <title>RFS Software mark</title>
+  <defs><marker id="dia" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M5 0 L10 5 L5 10 L0 5 Z" fill="#ED7D31"/></marker></defs>
+  <circle cx="53.47" cy="64.45" r="33.05" fill="#002060" stroke="#4472C4" stroke-width="1"/>
+  <circle cx="53.47" cy="63.86" r="23.46" fill="#E7E6E6" stroke="#4472C4" stroke-width="1"/>
+  <circle cx="53.47" cy="65.09" r="12.82" fill="#002060" stroke="#4472C4" stroke-width="1"/>
+  <circle cx="53.47" cy="65.08" r="5.42" fill="#E7E6E6" stroke="#4472C4" stroke-width="1"/>
+  <line x1="53.47" y1="31.4" x2="53.47" y2="59.66" stroke="#ED7D31" stroke-width="2" marker-start="url(#dia)"/>
+  <line x1="62.54" y1="74.15" x2="57.31" y2="68.92" stroke="#ED7D31" stroke-width="2" marker-start="url(#dia)"/>
+  <line x1="36.88" y1="80.44" x2="49.64" y2="68.92" stroke="#ED7D31" stroke-width="2" marker-start="url(#dia)"/>
+</svg>

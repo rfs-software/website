@@ -6,12 +6,16 @@ Plain static HTML and CSS: no build step, no cookies, no analytics, nothing load
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Home: services, how we work, about, contact |
+| `index.html` | Home: custom software services, clients, delivery process, SAP expertise, about and founder, contact |
 | `legal.html` | Company information (legal name, form, state, location, email) |
 | `privacy.html` | Privacy Policy |
 | `terms.html` | Terms of Use (Georgia law, Fulton County venue) |
 | `404.html` | Not-found page |
-| `styles.css` | All styles (light and dark mode) |
+| `styles.css` | All styles (light and dark mode), colors taken from the logo |
+| `assets/rfs-logo-on-dark.svg` | Logo lockup for dark backgrounds (header, footer, 404) |
+| `assets/rfs-logo-on-light.svg` | Logo lockup for light backgrounds |
+| `assets/rfs-logo-card.svg` | Logo on its navy rounded card |
+| `assets/rfs-mark.svg`, `favicon.svg` | Radar mark only |
 | `CNAME` | Custom domain for GitHub Pages (`www.rfs-software.com`) |
 
 ## Edit and publish
@@ -42,3 +46,11 @@ HTTPS certificate is issued by GitHub automatically.
 | TXT | _github-pages-challenge-rfs-software | (value from GitHub org settings, Pages, verified domains) |
 
 Leave the Microsoft 365 email records (MX, autodiscover, SPF/TXT) as they are.
+
+## Logo
+
+The logo files come from the brand master in Google Drive (`My Drive/RFS Brand/`).
+The "RFS" and "Software" wordmark is set in Teko (SIL Open Font License) and has
+been converted to vector outlines, so the site loads no web font. To change the
+wordmark, edit the brand master and regenerate the outlines; do not add a Google
+Fonts link, because the Privacy Policy says the site makes no third-party requests.
